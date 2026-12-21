@@ -1,85 +1,32 @@
-# **Twitter Automation Scripts**  
-این مخزن شامل سه اسکریپت است که برای انجام عملیات خودکار در حساب توییتر شما طراحی شده‌اند:  
+# Twitter Manager
 
-- 🧹 **Unfollow Users:** آنفالو کردن همه کاربران.  
-- 🗑️ **Delete Tweets:** حذف توییت‌ها و ری‌توییت‌ها.  
-- ❌ **Delete Likes:** حذف لایک‌ها از توییت‌ها.  
+Browser console scripts for cleaning up a Twitter (X) account.
 
----
+| Script | What it does | Page to open |
+| --- | --- | --- |
+| `unfollowedUsers.js` | Unfollows every account that does not follow you back | Your **Following** list |
+| `deletedTweets.js` | Deletes your tweets and undoes your retweets | Your profile, **Posts** tab |
+| `deletedLikes.js` | Removes your likes | Your profile, **Likes** tab |
 
-## **📋 راهنمای استفاده**  
+## Usage
 
-### **1. ورود به حساب توییتر**  
-ابتدا وارد حساب توییتر خود شوید:  
-- **برای آنفالو کردن کاربران:**  
-  به بخش **Following** بروید (لیست کسانی که فالو کرده‌اید).  
-- **برای حذف توییت‌ها یا ری‌توییت‌ها:**  
-  به پروفایل خود و بخش **Tweets** بروید.  
-- **برای حذف لایک‌ها:**  
-  به بخش **Likes** در پروفایل خود بروید.  
+1. Log in to Twitter in your browser (Chrome is recommended) and open the page listed for the script you want to run.
+2. Open the developer console:
+   - Windows / Linux: `Ctrl + Shift + J`
+   - macOS: `Cmd + Option + J`
+3. Copy the full contents of the script, paste it into the console and press `Enter`.
 
----
+If the console shows a **"Paste is not allowed"** warning, type `allow pasting`, press `Enter`, then paste the script again.
 
-### **2. باز کردن Developer Tools**  
-مرورگر خود را باز کنید (**گوگل کروم** پیشنهاد می‌شود) و ابزار توسعه‌دهنده را باز کنید:  
-- **ویندوز:** دکمه‌های `Ctrl + Shift + J` را فشار دهید.  
-- **مک:** دکمه‌های `Cmd + Option + J` را فشار دهید.  
+## Settings
 
----
+Each script has a `timeout` variable at the top, in seconds (default `5`). The script repeats its work at this interval and scrolls down to load more items.
 
-### **3. اجرای اسکریپت‌ها**  
-1. وارد تب **Console** در Developer Tools شوید.  
-2. اسکریپت مورد نظر خود (یکی از فایل‌های `deletedLikes.js`، `deletedTweets.js`، یا `unfollowedUsers.js`) را **کپی** کنید.  
-3. در کنسول **Paste** کنید.  
-4. دکمه `Enter` را فشار دهید تا اسکریپت اجرا شود.  
+If you hit rate limits or are processing a large number of items, raise it to `10` or `15`.
 
----
+## Notes
 
-### **4. در صورت بروز خطا**  
-اگر با خطای **Paste is not allowed** مواجه شدید:  
-1. دستور `allow paste` را در کنسول تایپ کنید و `Enter` بزنید.  
-2. مجدداً اسکریپت را جای‌گذاری کنید و اجرا کنید.  
-
----
-
-## **🚀 نکات مهم**  
-
-- **توقف اسکریپت:**  
-  برای متوقف کردن اجرای اسکریپت، کافیست صفحه را **رفرش** کنید (`F5`).  
-
-- **افزایش Timeout برای عملیات بزرگ:**  
-  اگر قصد دارید تعداد زیادی آنفالو، حذف یا لایک انجام دهید، مقدار **Timeout** را در اسکریپت افزایش دهید (به‌عنوان مثال به `10` یا `15` ثانیه).  
-
-- **تست روی تعداد کم:**  
-  همیشه قبل از اجرای گسترده، اسکریپت را روی تعداد کمی اجرا کنید تا مطمئن شوید که درست کار می‌کند.  
-
-- ⚠️ **مسئولیت استفاده:**  
-  استفاده از این اسکریپت‌ها مسئولیت شخصی دارد. حتماً قوانین و سیاست‌های توییتر را رعایت کنید.  
-
----
-
-## **📂 اسکریپت‌ها**
-
-### **1. Unfollow Users (`unfollowedUsers.js`)**  
-این اسکریپت تمام کاربران را آنفالو می‌کند.  
-⚠️ **هشدار:** این اسکریپت بررسی نمی‌کند که آیا کاربری شما را فالو کرده است یا خیر. اگر قصد دارید این قابلیت اضافه شود، باید اسکریپت را تغییر دهید.  
-
-### **2. Delete Tweets (`deletedTweets.js`)**  
-این اسکریپت تمامی توییت‌ها و ری‌توییت‌های شما را حذف می‌کند.  
-
-### **3. Delete Likes (`deletedLikes.js`)**  
-این اسکریپت تمام لایک‌های شما روی توییت‌ها را حذف می‌کند.  
-
----
-
-## **💾 نصب و استفاده**
-
-1. فایل‌های اسکریپت را از این مخزن دانلود کنید یا کدهای آن‌ها را کپی کنید.  
-2. دستورالعمل‌های بالا را برای هر اسکریپت دنبال کنید.  
-
----
-
-## **🤝 پشتیبانی**  
-اگر با مشکلی مواجه شدید یا به کمک نیاز دارید:  
-- یک **Issue** جدید در این مخزن باز کنید.  
-- یا با من تماس بگیرید. 🚀  
+- **Stop a script:** refresh the page (`F5`).
+- **Test first:** run a script briefly on a few items to check it works before letting it run on everything.
+- The scripts depend on Twitter's page layout and English UI labels (for example, the **Delete** menu item). If Twitter changes its interface or your account uses another language, they may stop working.
+- These actions cannot be undone. Use the scripts at your own risk and follow Twitter's rules.
